@@ -1,14 +1,14 @@
 # 我就是想试试这个能不能做出来
 
-Hi~我是南荫，脑子里冒出 "要是有个东西能…" 的时候，一般就真去做了……
+Hi~我是南荫 👋 脑子里冒出 "要是有个东西能…" 的时候，一般就真去做了……
 
-白天闭目养神，晚上折腾点自己想玩的东西。
+☀️ 白天闭目养神，🌙 晚上折腾点自己想玩的东西。
 判断一件事值不值得做只有一个标准：**好不好玩**。
 
 手边同时开着好几件。写代码只是其中最顺手的一种手段，
 做出来的东西都摊在下面，看东西比看描述清楚。
 
-## 折腾过的
+## 🧰 折腾过的
 
 | 仓库 | 一句话 |
 | --- | --- |
@@ -17,9 +17,9 @@ Hi~我是南荫，脑子里冒出 "要是有个东西能…" 的时候，一般�
 | [Mo-Inktrace](https://github.com/Nanyin520/Mo-Inktrace) | 图片隐形水印与溯源 |
 | [rapid-learning-coach](https://github.com/Nanyin520/rapid-learning-coach) | 把学习科学写成可执行的对话协议 |
 
-Emmm~后续不定时上线然后更新其他有意思的项目，记得时常来看看我。
+Emmm~ 后续不定时上线，更新点其他有意思的项目，记得常来看看我 👀
 
-## 正在用
+## 🎒 正在用
 
 **主武器（写代码）**
 
@@ -43,10 +43,41 @@ Emmm~后续不定时上线然后更新其他有意思的项目，记得时常来
 ![Windows](https://img.shields.io/badge/-Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-## 不写代码的时候
+## 🍵 不写代码的时候
 
 咖啡（手冲到半自动都折腾过）、摩旅、city walk、和朋友们玩桌游。
 
-## 想聊两句
+## 💬 想聊两句
 
 开个 issue 就行，比邮箱快。
+
+---
+
+<details>
+<summary><b>English</b> · click to expand</summary>
+
+### I just want to see if I can actually build it.
+
+Hi, I'm Nanyin 👋 Whenever a thought like "wouldn't it be neat if something could…" shows up in my head, I usually end up going and building it.
+
+☀️ Days: doing very little. 🌙 Nights: tinkering with whatever seems fun.
+The only criterion I use to decide whether something is worth doing: **is it fun?**
+
+Code just happens to be the handiest tool I have. Everything I've made is listed below — the thing itself says more than a description can.
+
+**Things I've built**
+
+- [`file-toolkit`](https://github.com/Nanyin520/file-toolkit) — a Windows file toolkit: one exe, zero dependencies
+- [`periodic-table-3d`](https://github.com/Nanyin520/periodic-table-3d) — 118 elements, four views, vanilla JS
+- [`Mo-Inktrace`](https://github.com/Nanyin520/Mo-Inktrace) — invisible watermarking and tracing for images
+- [`rapid-learning-coach`](https://github.com/Nanyin520/rapid-learning-coach) — learning science, written as an executable dialogue protocol
+
+**Stack** — Python · C# / .NET · JavaScript · HTML / CSS · SQLite
+**Tools** — Git · GitHub Actions · VS Code · PowerShell
+**Runs on** — Windows · Linux
+
+**Away from the keyboard** — coffee (from pour-over to semi-automatic), motorcycle trips, city walks, board games with friends.
+
+Want to talk? Open an issue — faster than email.
+
+</details>
