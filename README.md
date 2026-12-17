@@ -1,5 +1,6 @@
 # 我就是想试试这个能不能做出来
 
+Hi~我是南荫，脑子里冒出 "要是有个东西能…" 的时候，一般就真去做了……
 白天闭目养神，晚上折腾点自己想玩的东西。
 判断一件事值不值得做只有一个标准：**好不好玩**。
 
@@ -14,6 +15,7 @@
 | [periodic-table-3d](https://github.com/Nanyin520/periodic-table-3d) | 118 个元素，四种视图，纯原生 JS |
 | [Mo-Inktrace](https://github.com/Nanyin520/Mo-Inktrace) | 图片隐形水印与溯源 |
 | [rapid-learning-coach](https://github.com/Nanyin520/rapid-learning-coach) | 把学习科学写成可执行的对话协议 |
+| Emmm~后续不定时上线然后更新其他有意思的项目，记得时常来看看我。
 
 ## 正在用
 
