@@ -16,6 +16,7 @@ Hi~我是南荫 👋 脑子里冒出 "要是有个东西能…" 的时候，一�
 | [periodic-table-3d](https://github.com/Nanyin520/periodic-table-3d) | 118 个元素，四种视图，纯原生 JS |
 | [Mo-Inktrace](https://github.com/Nanyin520/Mo-Inktrace) | 图片隐形水印与溯源 |
 | [rapid-learning-coach](https://github.com/Nanyin520/rapid-learning-coach) | 把学习科学写成可执行的对话协议 |
+| [xiaojiazi](https://github.com/Nanyin520/xiaojiazi) | 用药与检查事项提醒小程序，零依赖，数据只存本机 |
 
 Emmm~ 后续不定时上线，更新点其他有意思的项目，记得常来看看我 👀
 
@@ -28,8 +29,8 @@ Emmm~ 后续不定时上线，更新点其他有意思的项目，记得常来�
 ![.NET](https://img.shields.io/badge/-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![微信小程序](https://img.shields.io/badge/-WeChat%20Mini%20Program-07C160?style=flat-square&logo=wechat&logoColor=white)
 
 **副手（干活工具）**
 
@@ -71,8 +72,9 @@ Code just happens to be the handiest tool I have. Everything I've made is listed
 - [`periodic-table-3d`](https://github.com/Nanyin520/periodic-table-3d) — 118 elements, four views, vanilla JS
 - [`Mo-Inktrace`](https://github.com/Nanyin520/Mo-Inktrace) — invisible watermarking and tracing for images
 - [`rapid-learning-coach`](https://github.com/Nanyin520/rapid-learning-coach) — learning science, written as an executable dialogue protocol
+- [`xiaojiazi`](https://github.com/Nanyin520/xiaojiazi) — a medication and appointment reminder mini program: zero dependencies, all data stays on the device
 
-**Stack** — Python · C# / .NET · JavaScript · HTML / CSS · SQLite
+**Stack** — Python · C# / .NET · JavaScript · HTML · SQLite · WeChat Mini Program
 **Tools** — Git · GitHub Actions · VS Code · PowerShell
 **Runs on** — Windows · Linux
 
